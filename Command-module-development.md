@@ -18,6 +18,6 @@ def run(self, target, nickname, message):
 Create the file "modules/command_hello.py" and input the following:
 ```
 def run(self, target, nickname, message):
-       self.msgSend(target, nickname, "Hello World!")
+    self.msgSend(target, nickname, "Hello World!")
 ```
 When "hello" is sent to the bot, it should respond with "Hello World!".
