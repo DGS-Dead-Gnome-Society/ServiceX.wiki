@@ -16,6 +16,7 @@ A pipe is used to delimit choices which can be passed as an argument.
 
 ### Echo
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters \t (Tab) which will return 4 whitespace characters and \n (Newline). Also, ServiceX's tag system can be used with echo.
+
 **Syntax:** ```utilities echo ["<string>"]```
 
 **Example usage:**
