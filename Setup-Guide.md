@@ -20,5 +20,5 @@ $ ./servicex-setup
 
 **Run servicex:**
 ```
-$ ./service-setup
+$ ./servicex
 ```
