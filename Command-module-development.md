@@ -1,4 +1,4 @@
-**This needs documenting**
+**This needs documenting, I'm not very good at writing development documentation however I've laid out some basics to go off and learn from**
 
 All modules are stored in the modules directory, command module filenames are in the format "command_foo.py" where "foo" is the name of a command.
 
