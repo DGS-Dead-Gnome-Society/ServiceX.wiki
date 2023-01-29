@@ -19,7 +19,7 @@ A pipe is used to delimit choices which can be passed as an argument.
 
 **Syntax:** ```utilities echo ["<string>"]```
 
-**Example usage:**
+**Demonstration:**
 ```
 17:46 <s98259> !utilities echo "The current time is:\t<time>\nThe current date is:\t<date>\ntest\t\t\t\t\ttest"
 17:46 <Yuki> s98259: The current time is:    17:46:57
