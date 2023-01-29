@@ -4,25 +4,16 @@ Required arguments are surrounded in triangular brackets.
 Optional arguments are surrounded in square brackets.
 A pipe is used to delimit choices which can be passed as an argument.
 
-## Joining a channel
-**Syntax:** ```channel join <channel>```
+## Channels
+**Join a channel:** ```channel join <channel>```
+**Part a channel:** ```channel part [channel]```
+**Cycle a channel:** ```channel cycle [channel]```
+**List joined channels:** ```channel list [count|fancy]```
 
-## Parting a channel
-**Syntax:** ```channel part [channel]```
+## Utilities
+* **Request the current date:** ```utilities date```
+* **Request the current time:** ```utilities time```
+* **Echo a string of text:** ```utilities echo```
 
-## Cycling a channel
-**Syntax:** ```channel cycle [channel]```
-
-## List channels
-This will list which channels the bot is in.
-**Syntax:** ```channel list [count|fancy]```
-
-## Date and time
-* **Request the date:** ```utilities date```
-* **Request the time:** ```utilities time```
-
-## Echo a string of text
-* **Syntax:** ```utilities echo```
-
-## Get a developers excuse
-* **Syntax:** ```fun why```
+## Fun stuff
+* **Get a developers excuse:** ```fun why```
