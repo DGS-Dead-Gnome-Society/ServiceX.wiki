@@ -15,8 +15,16 @@ A pipe is used to delimit choices which can be passed as an argument.
 * **Request the current time:** ```utilities time```
 
 ### Echo
-Not any echo command but a powerful echo command. Echo supports escape characters \t (Tab) which will return 4 whitespace characters and \n (Newline). Also, ServiceX's tag system can be used with echo.
-* **Echo a string of text:** ```utilities echo ["<string>"]```
+**Description:** Not any echo command but a powerful echo command. Echo supports escape characters \t (Tab) which will return 4 whitespace characters and \n (Newline). Also, ServiceX's tag system can be used with echo.
+**Syntax:** ```utilities echo ["<string>"]```
+
+**Example usage:**
+```
+17:46 <s98259> !utilities echo "The current time is:\t<time>\nThe current date is:\t<date>\ntest\t\t\t\t\ttest"
+17:46 <Yuki> s98259: The current time is:    17:46:57
+17:46 <Yuki> s98259: The current date is:    2023-01-29
+17:46 <Yuki> s98259: test                    test
+```
 
 ## Fun stuff
 * **Get a developers excuse:** ```fun why```
