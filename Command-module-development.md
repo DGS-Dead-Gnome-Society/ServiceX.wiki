@@ -7,8 +7,11 @@ All modules require a run() definition like so:
 def run(self, target, nickname, message):
 ```
 
-## Send messages to users and in channels with self.msgSend()
-The self.msgSend() function is used to send messages to users and in channels.
+## Functions
+* **self.msgSend()**: Send message to a user or in a channel
+* **self.chanJoin()**: Join a channel
+* **self.chanPart()**: Part a channel
+* **self.frameData()**: Construct a dataframe from data suitable for passing to self.msgSend()**
 
 ## Basic Hello World program
 Create the file "modules/command_hello.py" and input the following:
