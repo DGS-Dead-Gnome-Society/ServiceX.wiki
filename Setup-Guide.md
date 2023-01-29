@@ -3,10 +3,12 @@
 $ git clone https://github.com/DGS-Dead-Gnome-Society/ServiceX.git
 ```
 
+
 **Change working directory**
 ```
 $ cd ServiceX
 ```
+
 
 **Run servicex-setup**
 
@@ -14,6 +16,7 @@ When using ServiceX for the first time, you are required to first run servicex-s
 ```
 $ ./servicex-setup
 ```
+
 
 **Run servicex:**
 ```
