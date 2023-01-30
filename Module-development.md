@@ -19,6 +19,11 @@ def command_hello(self, arguments):
     self.msgSend(target, nickname, "Hello World!")
 ```
 When "hello" is sent to the bot, it should respond with "Hello World!".
+**Demonstration:**
+```
+14:39 <s98259> !hello
+14:39 <Yuki> s98259: Hello World!
+```
 
 ## Have a command return a table of data
 ```
