@@ -18,7 +18,8 @@ def command_hello(self, arguments):
     target, nickname, message = arguments
     self.msgSend(target, nickname, "Hello World!")
 ```
-When "hello" is sent to the bot, it should respond with "Hello World!".
+When **hello** is sent to the bot, it should respond with **Hello World!**.
+
 **Demonstration:**
 ```
 14:39 <s98259> !hello
