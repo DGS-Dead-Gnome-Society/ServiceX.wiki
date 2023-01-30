@@ -12,7 +12,7 @@ All modules are stored in the modules directory, module filenames are in the for
 * **self.callCommand()**: Call a command
 
 ## Basic Hello World program
-Create the file "foo.py" in the modules directory where "foo" can be anything for example "mymodule" and input the following:
+Lets say we want the command **hello** to respond with **Hello World!**, you first need to create the file **foo.py** in the modules directory where **foo** can be anything for example **mymodule** and input the following:
 ```
 def command_hello(self, arguments):
     target, nickname, message = arguments
