@@ -13,11 +13,11 @@ A pipe is used to delimit choices which can be passed as an argument.
 ## Utilities
 * **Request the current date:** ```date```
 * **Request the current time:** ```time```
-* **Load a module:** ```modload <module>```
-* **Unload a module:** ```modunload <module>```
-* **List modules:** ```modlist```
-* **Enable a module (Buggy!):** ```modenable <module>```
-* **Disable a module (Buggy!):** ```moddisable <module>```
+* **Load a module:** ```module load <module>```
+* **Unload a module:** ```module unload <module>```
+* **List modules:** ```module list```
+* **Enable the automatic loading of a module:** ```module enable <module>```
+* **Disable the automatic loading of a module:** ```module disable <module>```
 
 ### Echo
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
