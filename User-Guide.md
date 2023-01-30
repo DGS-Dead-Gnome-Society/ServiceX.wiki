@@ -21,6 +21,10 @@ A pipe is used to delimit choices which can be passed as an argument.
 
 **Demonstration:**
 ```
+00:00 <s98259> !utilities echo test
+00:00 <Yuki> s98259: test
+00:01 <s98259> !utilities echo test test
+00:01 <Yuki> s98259: test
 17:46 <s98259> !utilities echo "The current time is:\t<time>\nThe current date is:\t<date>\ntest\t\t\t\t\ttest"
 17:46 <Yuki> s98259: The current time is:    17:46:57
 17:46 <Yuki> s98259: The current date is:    2023-01-29
