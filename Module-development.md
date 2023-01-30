@@ -26,8 +26,9 @@ def command_table(self, arguments):
     target, nickname, message = arguments
     self.msgSend(target, nickname, self.frameData(['Product', 'Weight'], [['Rice', '500g'], ['Pasta', '250g']]))
 ```
+**Demonstration:**
 ```
-14:39 <s98259> !test
+14:39 <s98259> !table
 14:39 <Yuki> s98259:    Product    Weight
 14:39 <Yuki> s98259: 0  Rice       500g
 14:39 <Yuki> s98259: 1  Pasta      250g
