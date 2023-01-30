@@ -9,6 +9,7 @@ All modules are stored in the modules directory, module filenames are in the for
 * **self.frameData()**: Construct a dataframe from data suitable for passing to **self.msgSend()**
 * **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
 * **self.loadModule()**: Load a module
+* **self.unloadModule()**: Unload a module
 * **self.callCommand()**: Call a command
 
 ## Basic Hello World command
