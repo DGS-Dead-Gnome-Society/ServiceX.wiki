@@ -17,7 +17,7 @@ def run(self, target, nickname, message):
 * **self.callCommand()**: Call a command
 
 ## Basic Hello World program
-Create the file "modules/mymodule.py" and input the following:
+Create the file "foo.py" in the modules directory where "foo" can be anything for example "mymodule" and input the following:
 ```
 def command_hello(self, arguments):
     target, nickname, message = arguments
