@@ -3,7 +3,7 @@
 All modules are stored in the modules directory, module filenames are in the format "foo.py" where "foo" is the name of the module.
 
 ## Functions
-* **self.msgSend()**: Send message to a user or in a channel
+* **self.msgSend()**: Send message to a user or in a channel (Parses **\n** and **\t**)
 * **self.chanJoin()**: Join a channel and add to the database
 * **self.chanPart()**: Part a channel and remove from the database
 * **self.frameData()**: Construct a dataframe from data suitable for passing to **self.msgSend()**
