@@ -11,7 +11,7 @@ All modules are stored in the modules directory, module filenames are in the for
 * **self.loadModule()**: Load a module
 * **self.callCommand()**: Call a command
 
-## Basic Hello World program
+## Basic Hello World command
 Lets say we want the command **hello** to respond with **Hello World!**, you first need to create the file **foo.py** in the modules directory where **foo** can be anything for example **mymodule** and input the following:
 ```
 def command_hello(self, arguments):
@@ -19,3 +19,10 @@ def command_hello(self, arguments):
     self.msgSend(target, nickname, "Hello World!")
 ```
 When "hello" is sent to the bot, it should respond with "Hello World!".
+
+## Have a command return a table of data
+```
+def command_table(self, arguments):
+    target, nickname, message = arguments
+    self.msgSend(target, nickname, self.frameData(['Product', 'Weight'], [['Rice', '500g'], ['Pasta', '250g']]))
+```
