@@ -12,12 +12,15 @@ def run(self, target, nickname, message):
 * **self.chanJoin()**: Join a channel and add to the database
 * **self.chanPart()**: Part a channel and remove from the database
 * **self.frameData()**: Construct a dataframe from data suitable for passing to self.msgSend()**
-* **self.parseTags()**: When a string containing "tags" (terms surrounded in triangular brackets for example <date> and <time>) is passed to this function, the tags are stripped and a string is returned with data in their place. The name of tags is supposed to be self-explanatory.
+* **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
+* **self.loadModule()**: Load a module
+* **self.callCommand()**: Call a command
 
 ## Basic Hello World program
-Create the file "modules/command_hello.py" and input the following:
+Create the file "modules/mymodule.py" and input the following:
 ```
-def run(self, target, nickname, message):
+def command_hello(self, arguments):
+    target, nickname, message = arguments
     self.msgSend(target, nickname, "Hello World!")
 ```
 When "hello" is sent to the bot, it should respond with "Hello World!".
