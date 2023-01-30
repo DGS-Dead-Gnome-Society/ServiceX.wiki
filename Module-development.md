@@ -1,11 +1,6 @@
 **This needs documenting, I'm not very good at writing development documentation however I've laid out some basics to go off and learn from.**
 
-All modules are stored in the modules directory, command module filenames are in the format "command_foo.py" where "foo" is the name of a command.
-
-All modules require a run() definition like so:
-```
-def run(self, target, nickname, message):
-```
+All modules are stored in the modules directory, module filenames are in the format "foo.py" where "foo" is the name of the module.
 
 ## Functions
 * **self.msgSend()**: Send message to a user or in a channel
