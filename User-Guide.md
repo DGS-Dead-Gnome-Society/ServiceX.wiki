@@ -5,31 +5,31 @@ Anything surrounded in square brackets is optional.
 A pipe is used to delimit choices which can be passed as an argument.
 
 ## Channels
-* **Join a channel:** ```channel join <channel>```
-* **Part a channel:** ```channel part [channel]```
-* **Cycle a channel:** ```channel cycle [channel]```
-* **List joined channels:** ```channel list [count|fancy]```
+* **Join a channel:** ```chanjoin <channel>```
+* **Part a channel:** ```chanpart [channel]```
+* **Cycle a channel:** ```chancycle [channel]```
+* **List joined channels:** ```chanlist [count|fancy]```
 
 ## Utilities
-* **Request the current date:** ```utilities date```
-* **Request the current time:** ```utilities time```
+* **Request the current date:** ```date```
+* **Request the current time:** ```time```
 
 ### Echo
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters \t (Tab) which will return 4 whitespace characters and \n (Newline). Also, ServiceX's tag system can be used with echo.
 
-**Syntax:** ```utilities echo ["<string>"]```
+**Syntax:** ```echo ["<string>"]```
 
 **Demonstration:**
 ```
-00:00 <s98259> !utilities echo test
+00:00 <s98259> echo test
 00:00 <Yuki> s98259: test
-00:01 <s98259> !utilities echo test test
+00:01 <s98259> echo test test
 00:01 <Yuki> s98259: test
-17:46 <s98259> !utilities echo "The current time is:\t<time>\nThe current date is:\t<date>\ntest\t\t\t\t\ttest"
+17:46 <s98259> echo "The current time is:\t<time>\nThe current date is:\t<date>\ntest\t\t\t\t\ttest"
 17:46 <Yuki> s98259: The current time is:    17:46:57
 17:46 <Yuki> s98259: The current date is:    2023-01-29
 17:46 <Yuki> s98259: test                    test
 ```
 
 ## Fun stuff
-* **Get a developers excuse:** ```fun why```
+* **Get a developers excuse:** ```why```
