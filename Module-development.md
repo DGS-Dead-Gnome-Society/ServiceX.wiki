@@ -6,7 +6,7 @@ All modules are stored in their very own directory within the modules directory,
 * **self.msgSend()**: Send message to a user or in a channel (Parses **\n** and **\t**)
 * **self.chanJoin()**: Join a channel and add to the database
 * **self.chanPart()**: Part a channel and remove from the database
-* **self.frameData()**: Construct a dataframe from data suitable for passing to **self.msgSend()**
+* **self.dataGrid()**: Construct a grid of data suitable for passing to **self.msgSend()**
 * **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
 * **self.loadModule()**: Load a module
 * **self.unloadModule()**: Unload a module
