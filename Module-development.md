@@ -40,3 +40,21 @@ def command_table(self, arguments):
 14:39 <Yuki> s98259: 0  Rice       500g
 14:39 <Yuki> s98259: 1  Pasta      250g
 ```
+
+## Creating a variable
+ServiceX has a variable system where developers can define variables that can be returned over IRC in channels and PM. To create, you must create a definition in your module file called **variable_foo** where **foo** is the name of the variable. Lets say we want our variable to be called **hello** and we want it to return **Hello World!**, you would that like so:
+```
+def variable_hello(self):
+    return "Hello World!"
+```
+When the bot is passed **$hello** over IRC somehow **Hello World!**, it should return **Hello World!** as its value. Below is a demonstration of that using the **echo** command so we can see its return.
+**Demonstration:**
+```
+13:06 <s98259> !echo $hello
+13:06 <Yuki> s98259: Hello World!
+13:09 <s98259> !echo $hello And hello nito!
+13:09 <Yuki> s98259: Hello World! And hello nito!
+13:10 <s98259> !echo "$hello\nAnd hello nito!"
+13:10 <Yuki> s98259: Hello World!
+13:10 <Yuki> s98259: And hello nito!
+```
