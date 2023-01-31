@@ -1,6 +1,6 @@
 **This needs documenting, I'm not very good at writing development documentation however I've laid out some basics to go off and learn from.**
 
-All modules are stored in the modules directory, module filenames are in the format "foo.py" where "foo" is the name of the module.
+All modules are stored in their very own directory within the modules directory, this means that if a module is called **foo** then it will be stored within the **modules/foo/** directory. Each module has a file containing its initial code called **init.py** and is the first file to be invoked.
 
 ## Functions
 * **self.msgSend()**: Send message to a user or in a channel (Parses **\n** and **\t**)
