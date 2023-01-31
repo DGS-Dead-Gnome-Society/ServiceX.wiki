@@ -10,7 +10,7 @@ All modules are stored in the modules directory, module filenames are in the for
 * **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
 * **self.loadModule()**: Load a module
 * **self.unloadModule()**: Unload a module
-* **self.callCommand()**: Will check if command exists in the modules and if it does will call it
+* **self.callCommand()**: Will check if command exists in the loaded modules and if it does will call it
 
 ## Basic Hello World command
 Lets say we want the command **hello** to respond with **Hello World!**, you first need to create the file **foo.py** in the modules directory where **foo** can be anything for example **mymodule** and input the following:
