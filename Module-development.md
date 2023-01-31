@@ -41,8 +41,8 @@ def command_table(self, arguments):
 14:39 <Yuki> s98259: 1  Pasta      250g
 ```
 
-## Creating a variable
-ServiceX has a variable system where developers can assign variables which the value of can be returned over IRC in channels and PM. One use for variables is constructing strings from substrings via IRC channels and PM. To assign a variable, you must create a definition in your module file called **variable_foo** where **foo** is the name of the variable. Lets say we want our variable to be called **hello** and we want it to return **Hello World!**, you would do that like so:
+## Creating variables
+ServiceX has a variable system where developers can assign variables which the value of can be returned over IRC in channels and PM, these variables could probably be seen as constants depending on which perspective you look at them from, for example from an IRC end user perspective, they're constant and never changing, they're hard coded. One use for variables is constructing strings from substrings via IRC channels and PM. To assign a variable, you must create a definition in your module file called **variable_foo** where **foo** is the name of the variable. Lets say we want our variable to be called **hello** and we want it to return **Hello World!**, you would do that like so:
 ```
 def variable_hello(self):
     return "Hello World!"
