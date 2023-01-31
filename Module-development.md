@@ -7,7 +7,7 @@ All modules are stored in their very own directory within the modules directory,
 * **self.chanJoin()**: Join a channel and add to the database
 * **self.chanPart()**: Part a channel and remove from the database
 * **self.dataGrid()**: Construct a grid of data suitable for passing to **self.msgSend()**
-* **self.chunkifyList()**: Break down a list into lists of more or less equal size, the output of this function can be passed to the **self.dataGrid()** to create a grid suitable for passing to **self.msgSend()**
+* **self.chunkifyList()**: Break down a list into lists of more or less equal size, the output of this function can be passed to the **self.dataGrid()** to create a grid of data suitable for passing to **self.msgSend()**
 * **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
 * **self.loadModule()**: Load a module
 * **self.unloadModule()**: Unload a module
