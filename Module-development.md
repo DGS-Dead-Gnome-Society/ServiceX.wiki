@@ -10,6 +10,8 @@ All modules are stored in their very own directory within the modules directory,
 * **self.variableParse()**: When a string containing variables is passed to this function, the variables are stripped and a string is returned with data in their place. The name of variables is supposed to be self-explanatory.
 * **self.loadModule()**: Load a module
 * **self.unloadModule()**: Unload a module
+* **self.enableModule()**: Enable a module, this will mark the module as **enabled** inside the database, that means that the module will be automatically loaded into memory
+* **self.disableModule()**: Disable a module, this will mark the module as **disabled** inside the database, that means that the module will not be automatically loaded into memory however you can still load it manually with **self.loadModule()**
 * **self.callCommand()**: Will check if command exists in the loaded modules and if it does will call it
 
 ## Basic Hello World command
