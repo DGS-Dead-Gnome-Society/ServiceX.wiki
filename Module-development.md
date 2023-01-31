@@ -50,6 +50,7 @@ def variable_hello(self):
     return "Hello World!"
 ```
 When the bot is passed **$hello** over IRC somehow, it should return **Hello World!** as its value. Below is a demonstration of that using the **echo** command so we can see its return.
+
 **Demonstration:**
 ```
 13:06 <s98259> !echo $hello
