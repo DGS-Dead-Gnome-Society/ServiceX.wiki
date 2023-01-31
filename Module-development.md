@@ -29,18 +29,18 @@ When **hello** is sent to the bot, it should respond with **Hello World!**.
 14:39 <Yuki> s98259: Hello World!
 ```
 
-## Have a command return a table of data
+## Have a command return a grid of data
 ```
 def command_table(self, arguments):
     target, nickname, message = arguments
-    self.msgSend(target, nickname, self.frameData(['Product', 'Weight'], [['Rice', '500g'], ['Pasta', '250g']]))
+    self.msgSend(target, nickname, self.frameData([['Product', 'Weight'], ['Rice', '500g'], ['Pasta', '250g']]))
 ```
 **Demonstration:**
 ```
 14:39 <s98259> !table
-14:39 <Yuki> s98259:    Product    Weight
-14:39 <Yuki> s98259: 0  Rice       500g
-14:39 <Yuki> s98259: 1  Pasta      250g
+14:39 <Yuki> s98259: Product    Weight
+14:39 <Yuki> s98259: Rice       500g
+14:39 <Yuki> s98259: Pasta      250g
 ```
 
 ## Creating variables
