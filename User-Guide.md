@@ -48,7 +48,15 @@ If you do not specify **-t** or **--timezone** option then the system time will 
 ### Parsing escape sequences
 To parse escape sequences, you need to pass the **-e** option like so:
 ```
-17:46 <s98259> !echo -e "The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest"
+17:46 <s98259> !echo -e "The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest\n"
+17:46 <YukiChan> s98259: The current time is:    17:46:57
+17:46 <YukiChan> s98259: The current date is:    2023-01-29
+17:46 <YukiChan> s98259: test                    test
+17:46 <YukiChan> s98259:
+```
+You can also tell echo not to parse escape trailing newlines with the **-n** option like so:
+```
+17:46 <s98259> !echo -e -n "The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest\n"
 17:46 <YukiChan> s98259: The current time is:    17:46:57
 17:46 <YukiChan> s98259: The current date is:    2023-01-29
 17:46 <YukiChan> s98259: test                    test
