@@ -51,6 +51,6 @@ Please note that the quotation marks around the string is important, if you do n
 ```
 00:49 <s98259> !echo -e The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
-
+```
 ## Fun stuff
 * **Get a developers excuse:** ```why```
