@@ -79,3 +79,25 @@ Please note that the quotation marks around the string are important, if you do 
 You can return the time using the **digiclock** command. The following example shows how the clock looks, please note that if your IRC client or terminal emulator does not use a **monospace font** then the clock will not display properly and such display problems are not faults with the clock but your choice of font or default font.
 
 ![](https://raw.githubusercontent.com/DGS-Dead-Gnome-Society/ServiceX/main/images/digiclock.png)
+### Dice (Yes, as in the ones you roll for fun)
+Running the **dice** command on its own will return the following:
+```
+02:57 <Helenah> !dice
+02:57 <YukiChan> Helenah: You rolled a single dice with 6 sides and got a 5.
+02:57 <Helenah> !dice
+02:57 <YukiChan> Helenah: You rolled a single dice with 6 sides and got a 1.
+```
+However specifying the **-c** or **--count** option will allow you to define the number of dice you want to roll like so:
+```
+03:04 <Helenah> !dice -c 20
+03:04 <YukiChan> Helenah: You rolled 20 dice with 6 sides and got a 6, 2, 4, 6, 5, 2, 1, 1, 1, 2, 2, 6, 6, 1, 3, 1, 5, 5, 5 and a 6.
+03:04 <Helenah> !dice -c 20
+03:04 <YukiChan> Helenah: You rolled 20 dice with 6 sides and got a 1, 1, 4, 3, 3, 3, 2, 2, 2, 5, 3, 1, 6, 5, 6, 1, 6, 2, 2 and a 1.
+```
+And specifying the **-s** or **--sides** option will allow you to define the number of sides like so:
+```
+03:06 <Helenah> !dice -s 20
+03:06 <YukiChan> Helenah: You rolled a single dice with 20 sides and got a 18.
+03:06 <Helenah> !dice -s 20
+03:06 <YukiChan> Helenah: You rolled a single dice with 20 sides and got a 15.
+```
