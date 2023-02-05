@@ -73,7 +73,7 @@ Please note that the quotation marks around the string are important, if you do 
 00:49 <s98259> !echo -e The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
 ```
-## Fun stuff
+## Fun stuff (Fun module)
 * **Get a developers excuse:** ```why```
 ### A digital clock (Yes, with the eight segment display feel but over IRC)
 You can return the time using the **digiclock** command. The following example shows how the clock looks, please note that if your IRC client or terminal emulator does not use a **monospace font** then the clock will not display properly and such display problems are not faults with the clock.
