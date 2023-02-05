@@ -11,14 +11,13 @@ A pipe is used to delimit choices which can be passed as an argument.
 * **List joined channels:** ```chanlist [count|fancy]```
 
 ## Utilities
-* **Request the current date:** ```date```
 * **Load a module:** ```module load <module>```
 * **Unload a module:** ```module unload <module>```
 * **List modules:** ```module list```
 * **Enable the automatic loading of a module:** ```module enable <module>```
 * **Disable the automatic loading of a module:** ```module disable <module>```
 
-## Using the date command
+## Using the date command (Utilities module)
 **Description:** The date command is used to request the date and time.
 ### Formatting
 The date command supports the interpreted sequences supported by the date command on Unix/Unix-like systems and can be specified to date like so:
@@ -33,7 +32,7 @@ You can also specify an IANA timezone to use with the **-t** or **--timezone** o
 00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
 ```
 If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything.
-### Echo
+### Using the echo (Utilities module)
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
 
 **Syntax:** ```echo ["<string>"]```
