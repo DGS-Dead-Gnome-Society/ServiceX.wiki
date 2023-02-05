@@ -74,5 +74,8 @@ Please note that the quotation marks around the string are important, if you do 
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
 ```
 ## Fun stuff
+### A digital clock (Yes, with the eight segment display feel but over IRC)
+You can return the time using the **digiclock** command. The following example shows how the clock looks, please note that if your IRC client or terminal emulator does not use a **monospace font** then the clock will not display properly.
+![](https://raw.githubusercontent.com/DGS-Dead-Gnome-Society/ServiceX/main/images/digiclock.png)
 * **Get a developers excuse:** ```why```
 * **Digital clock:** ```digiclock```
