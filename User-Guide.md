@@ -39,6 +39,7 @@ If you do not have a Unix-like system or the Unix-like system that you have does
 
 If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything (This may change in the future).
 ## Using the echo (Utilities module)
+**Description:** Echo a string of text back to you
 ### Most basic usage
 ```
 00:53 <s98259> !echo Hello World!
