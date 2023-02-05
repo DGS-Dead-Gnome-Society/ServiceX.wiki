@@ -18,7 +18,7 @@ A pipe is used to delimit choices which can be passed as an argument.
 * **Disable the automatic loading of a module:** ```module disable <module>```
 
 ## Basics
-### How to return a list of commands
+### How to return a list of commands (Utilities module)
 ```
 01:34 <s98259> !commands
 01:34 <YukiChan> s98259: There are 15 commands from 3 modules available, these commands are:
