@@ -32,6 +32,11 @@ The date command supports the interpreted sequences supported by the date comman
 00:00 <Helenah> !date -f "%Y-%m-%d %H:%M:%S"
 00:00 <YukiChan> Helenah: 2023-02-05 00:00:26
 ```
+Or you could be more creative:
+```
+00:00 <Helenah> !date -f "The current date is %Y-%m-%d and the current time is %H:%M:%S."
+00:00 <YukiChan> Helenah: The current date is 2023-02-05 and the current time is 00:00:26.
+```
 ### Time zones
 You can also specify a time zone string from the tz database with the **-t** or **--timezone** option, the following example shows you how to get the date and time for Amsterdam.
 ```
