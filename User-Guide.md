@@ -32,14 +32,7 @@ The standard path for the timezone database is /usr/share/zoneinfo/ on GNU/Linux
 ```
 awk '/^Z/ { print $2 }; /^L/ { print $3 }' /usr/share/zoneinfo/tzdata.zi
 ```
-Which should return a list (Not the full list) like so:
-```
-Africa/Algiers
-Atlantic/Cape_Verde
-Africa/Ndjamena
-...
-```
-For a list of time zones from the zt database, [click here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List), from the list, it is the **TZ database name** that you want.
+If you do not have a Unix-like system or the Unix-like system that you have does not support zoneinfo then you can still get a list of time zones from the zt database by clicking [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List), from the list, it is the **TZ database name** that you want.
 ```
 00:03 <Helenah> !date -f "%Y-%m-%d %H:%M:%S %Z" -t "Europe/Amsterdam"
 00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
