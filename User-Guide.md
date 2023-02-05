@@ -95,17 +95,17 @@ Running the **dice** command on its own will return the following:
 ```
 However specifying the **-c** or **--count** option will allow you to define the number of dice you want to roll like so:
 ```
-04:54 <Helenah> !dice -c 12
-04:54 <YukiChan> Helenah: You rolled 12 dice with 6 sides and got a 6, 4, 5, 3, 1, 2, 6, 6, 1, 5, 1 and a 4.
-04:54 <Helenah> !dice -c 12
-04:54 <YukiChan> Helenah: You rolled 12 dice with 6 sides and got a 5, 3, 2, 6, 2, 4, 2, 6, 6, 3, 6 and a 3.
+04:57 <Helenah> !dice -c 10
+04:57 <YukiChan> Helenah: You rolled 10 dice with 6 sides and got a 2, 2, 1, 6, 5, 3, 3, 5, 4 and a 2.
+04:57 <Helenah> !dice -c 10
+04:57 <YukiChan> Helenah: You rolled 10 dice with 6 sides and got a 6, 2, 6, 6, 1, 3, 2, 2, 3 and a 4.
 ```
 And specifying the **-s** or **--sides** option will allow you to define the number of sides like so:
 ```
-04:55 <Helenah> !dice -c 10
-04:55 <YukiChan> Helenah: You rolled 10 dice with 6 sides and got a 2, 4, 2, 2, 4, 4, 6, 5, 2 and a 4.
-04:55 <Helenah> !dice -c 10
-04:55 <YukiChan> Helenah: You rolled 10 dice with 6 sides and got a 3, 6, 6, 5, 1, 6, 4, 4, 5 and a 6.
+04:56 <Helenah> !dice -s 20
+04:56 <YukiChan> Helenah: You rolled a single dice with 20 sides and got a 7.
+04:56 <Helenah> !dice -s 20
+04:56 <YukiChan> Helenah: You rolled a single dice with 20 sides and got a 12.
 ```
 ### Digits (Display digits like digiclock does)
 You can return a digit or a sequence of digits in box characters using the **digits** command. The following image shows how the digits look, please note that if your IRC client or terminal emulator does not use a **monospace font** then the digits will not display properly and such display problems are no fault of the digits command but your choice of font or default font. Seems as a lot of [ASCII](https://en.wikipedia.org/wiki/ASCII_art) and [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art flies around on IRC, it is recommended that you use a monospace font for your IRC client or terminal emulator.
