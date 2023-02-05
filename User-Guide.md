@@ -12,13 +12,26 @@ A pipe is used to delimit choices which can be passed as an argument.
 
 ## Utilities
 * **Request the current date:** ```date```
-* **Request the current time:** ```time```
 * **Load a module:** ```module load <module>```
 * **Unload a module:** ```module unload <module>```
 * **List modules:** ```module list```
 * **Enable the automatic loading of a module:** ```module enable <module>```
 * **Disable the automatic loading of a module:** ```module disable <module>```
 
+## Using the date command
+**Description:** The date command is used to request the date and time.
+### Formatting
+The date command supports the interpreted sequences supported by the date command on Unix/Unix-like systems and can be specified to date like so:
+```
+00:00 <Helenah> !date -f "%Y-%m-%d %H:%M:%S"
+00:00 <YukiChan> Helenah: 2023-02-05 00:00:26
+```
+### Timezones
+You can also specify an IANA timezone to use with the **-t** or **--timezone** option, for example you can get the date and time in Amsterdam like so:
+```
+00:03 <Helenah> !date -f "%Y-%m-%d %H:%M:%S %Z" -t "Europe/Amsterdam"
+00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
+```
 ### Echo
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
 
