@@ -34,6 +34,11 @@ You can also specify a time zone string from the tz database with the **-t** or 
 If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything (This may change in the future).
 ## Using the echo (Utilities module)
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
+### Most basic usage
+```
+00:53 <s98259> !echo Hello World!
+00:53 <YukiChan> s98259: Hello World!
+```
 ### Parsing escape sequences
 To parse escape sequences, you need to pass the **-e** option like so:
 ```
@@ -42,24 +47,10 @@ To parse escape sequences, you need to pass the **-e** option like so:
 17:46 <YukiChan> s98259: The current date is:    2023-01-29
 17:46 <YukiChan> s98259: test                    test
 ```
-Please note that the quotation marks around the string is important, if you do not surround your string in equotation marks then the escape sequences will not be parsed and your output will look more like this:
+Please note that the quotation marks around the string is important, if you do not surround your string in quotation marks then the escape sequences will not be parsed and your output will look more like this:
 ```
 00:49 <s98259> !echo -e The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
-```
-**Demonstration:**
-```
-00:00 <s98259> !echo test
-00:00 <YukiChan> s98259: test
-00:01 <s98259> !echo test1 test2
-00:01 <YukiChan> s98259: test1 test2
-00:01 <s98259> !echo test\ntest\ttest
-00:01 <YukiChan> s98259: testntestttest
-17:46 <s98259> !echo "The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest"
-17:46 <YukiChan> s98259: The current time is:    17:46:57
-17:46 <YukiChan> s98259: The current date is:    2023-01-29
-17:46 <YukiChan> s98259: test                    test
-```
 
 ## Fun stuff
 * **Get a developers excuse:** ```why```
