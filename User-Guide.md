@@ -28,7 +28,7 @@ The date command supports the interpreted sequences supported by the date comman
 ### Time zones
 You can also specify a time zone string from the tz database with the **-t** or **--timezone** option, the following example shows you how to get the date and time for Amsterdam.
 
-The standard path for the timezone database is /usr/share/zoneinfo/ in GNU/Linux distributions, macOS and some other Unix-like systems. If this path exists on your Unix-like system and is populated then you should be able to return a list like so:
+The standard path for the timezone database is /usr/share/zoneinfo/ on GNU/Linux distributions, macOS and some other Unix-like systems. If this path exists on your Unix-like system and is populated then you should be able to return a list like so:
 ```
 awk '/^Z/ { print $2 }; /^L/ { print $3 }' /usr/share/zoneinfo/tzdata.zi
 ```
