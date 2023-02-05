@@ -108,6 +108,6 @@ And specifying the **-s** or **--sides** option will allow you to define the num
 03:06 <YukiChan> Helenah: You rolled a single dice with 20 sides and got a 15.
 ```
 ### Digits (Display digits like digiclock does)
-You can return a digit or a sequence of digits in box characters using the **digits** command. The following image shows how the digits look, please note that if your IRC client or terminal emulator does not use a **monospace font** then the digits will not display properly and such display problems are not faults with the clock but your choice of font or default font. Seems as a lot of [ASCII](https://en.wikipedia.org/wiki/ASCII_art) and [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art flies around on IRC, it is recommended that you use a monospace font for your IRC client or terminal emulator.
+You can return a digit or a sequence of digits in box characters using the **digits** command. The following image shows how the digits look, please note that if your IRC client or terminal emulator does not use a **monospace font** then the digits will not display properly and such display problems are no fault of the digits command but your choice of font or default font. Seems as a lot of [ASCII](https://en.wikipedia.org/wiki/ASCII_art) and [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art flies around on IRC, it is recommended that you use a monospace font for your IRC client or terminal emulator.
 
 ![](https://raw.githubusercontent.com/DGS-Dead-Gnome-Society/ServiceX/main/images/digits.png)
