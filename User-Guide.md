@@ -25,6 +25,10 @@ A pipe is used to delimit choices which can be passed as an argument.
 01:34 <YukiChan> s98259: commands  echo  module  time   chancycle  chanlist  dice       why
 01:34 <YukiChan> s98259: date      help  nick    uname  chanjoin   chanpart  digiclock
 ```
+### Joining and parting channels
+* **Join a channel:** ```chanjoin <channel>```
+* **Part a channel:** ```chanpart [channel]```
+* **Cycle a channel:** ```chancycle [channel]```
 ## Using the date command (Utilities module)
 **Description:** The date command is used to request the date and time.
 ### Formatting
