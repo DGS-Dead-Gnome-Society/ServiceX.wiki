@@ -83,6 +83,7 @@ These commands are **just for fun**, they are **toys** and to only be used in ch
 * **Get a developers excuse:** ```why```
 ### A digital clock (Yes, with the eight segment display feel but over IRC)
 You can return the time using the **digiclock** command. The following image shows how the clock looks, please note that if your IRC client or terminal emulator does not use a **monospace font** then the clock will not display properly and such display problems are not faults with the clock but your choice of font or default font. Seems as a lot of [ASCII](https://en.wikipedia.org/wiki/ASCII_art) and [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art flies around on IRC, it is recommended that you use a monospace font for your IRC client or terminal emulator. Just like with the date command, digiclock supports the **-t** or **--timezone** option.
+
 ![](https://raw.githubusercontent.com/DGS-Dead-Gnome-Society/ServiceX/main/images/digiclock.png)
 ### Dice (Yes, as in the ones you roll for fun)
 Running the **dice** command on its own will return the following:
