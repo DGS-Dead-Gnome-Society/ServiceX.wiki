@@ -26,7 +26,7 @@ The date command supports the interpreted sequences supported by the date comman
 00:00 <YukiChan> Helenah: 2023-02-05 00:00:26
 ```
 ### Timezones
-You can also specify an IANA timezone to use with the **-t** or **--timezone** option, for example you can get the date and time in Amsterdam like so:
+You can also specify a time zone string from the tz database with the **-t** or **--timezone** option, the following example shows you how to get the date and time for Amsterdam, for a lit of time zones from the zt database, [click here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List).:
 ```
 00:03 <Helenah> !date -f "%Y-%m-%d %H:%M:%S %Z" -t "Europe/Amsterdam"
 00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
