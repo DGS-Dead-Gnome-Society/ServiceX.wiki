@@ -54,3 +54,4 @@ Please note that the quotation marks around the string is important, if you do n
 ```
 ## Fun stuff
 * **Get a developers excuse:** ```why```
+* **Digital clock:** ```digiclock```
