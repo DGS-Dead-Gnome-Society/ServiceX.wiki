@@ -95,9 +95,10 @@ Running the **dice** command on its own will return the following:
 ```
 However specifying the **-c** or **--count** option will allow you to define the number of dice you want to roll like so:
 ```
-04:53 <YukiChan> Helenah: You rolled 15 dice with 6 sides and got a 2, 6, 1, 5, 3, 1, 1, 6, 1, 6, 5, 1, 3, 4 and a 2.
-04:53 <Helenah> !dice -c 15
-04:53 <YukiChan> Helenah: You rolled 15 dice with 6 sides and got a 5, 1, 3, 1, 1, 5, 6, 3, 2, 5, 5, 2, 3, 4 and a 4.
+04:54 <Helenah> !dice -c 12
+04:54 <YukiChan> Helenah: You rolled 12 dice with 6 sides and got a 6, 4, 5, 3, 1, 2, 6, 6, 1, 5, 1 and a 4.
+04:54 <Helenah> !dice -c 12
+04:54 <YukiChan> Helenah: You rolled 12 dice with 6 sides and got a 5, 3, 2, 6, 2, 4, 2, 6, 6, 3, 6 and a 3.
 ```
 And specifying the **-s** or **--sides** option will allow you to define the number of sides like so:
 ```
