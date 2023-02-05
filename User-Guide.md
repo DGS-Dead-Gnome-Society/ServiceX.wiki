@@ -1,4 +1,4 @@
-A user guide to get you started with using ServiceX, if you are wanting to setup ServiceX [click here](https://github.com/DGS-Dead-Gnome-Society/ServiceX/wiki/Setup-Guide).
+A user guide to get you started with using ServiceX, if you are wanting to setup ServiceX then [click here](https://github.com/DGS-Dead-Gnome-Society/ServiceX/wiki/Setup-Guide).
 
 Anything surrounded in triangular brackets is required.
 Anything surrounded in square brackets is optional.
