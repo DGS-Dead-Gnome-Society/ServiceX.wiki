@@ -32,7 +32,7 @@ You can also specify an IANA timezone to use with the **-t** or **--timezone** o
 00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
 ```
 If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything.
-### Using the echo (Utilities module)
+## Using the echo (Utilities module)
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
 
 **Syntax:** ```echo ["<string>"]```
