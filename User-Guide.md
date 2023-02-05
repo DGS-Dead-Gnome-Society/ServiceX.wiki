@@ -61,7 +61,7 @@ You can also tell echo not to parse escape trailing newlines with the **-n** opt
 17:46 <YukiChan> s98259: The current date is:    2023-01-29
 17:46 <YukiChan> s98259: test                    test
 ```
-Please note that the quotation marks around the string is important, if you do not surround your string in quotation marks then the escape sequences will not be parsed and your output will look more like this:
+Please note that the quotation marks around the string are important, if you do not surround your string in quotation marks then the escape sequences will not be parsed and your output will look more like this:
 ```
 00:49 <s98259> !echo -e The current time is:\t$time\nThe current date is:\t$date\ntest\t\t\t\t\ttest
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
