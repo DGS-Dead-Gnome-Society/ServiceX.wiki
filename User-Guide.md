@@ -79,7 +79,7 @@ Please note that the quotation marks around the string are important, if you do 
 00:49 <YukiChan> s98259: The current time is:t00:49:41nThe current date is:t2023-02-05ntestttttttest
 ```
 ## Fun stuff (Fun module)
-These commands are **just for fun**, they are **toys** and to only be used in channels where appropriate, some of these commands are noisy, please try to respect the people around you.
+These commands are **just for fun**, they are **toys** and to only be used in channels where appropriate, some of these commands are noisy and will be considered anti-social in some or most environments, please try to respect the people around you, ask channel owners for permission to have your bot in their channel.
 * **Get a developers excuse:** ```why```
 ### A digital clock (Yes, with the eight segment display feel but over IRC)
 You can return the time using the **digiclock** command. The following image shows how the clock looks, please note that if your IRC client or terminal emulator does not use a **monospace font** then the clock will not display properly and such display problems are not faults with the clock but your choice of font or default font. Seems as a lot of [ASCII](https://en.wikipedia.org/wiki/ASCII_art) and [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art flies around on IRC, it is recommended that you use a monospace font for your IRC client or terminal emulator. Just like with the date command, digiclock supports the **-t** or **--timezone** option.
