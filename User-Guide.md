@@ -39,7 +39,6 @@ If you do not have a Unix-like system or the Unix-like system that you have does
 
 If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything (This may change in the future).
 ## Using the echo (Utilities module)
-**Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
 ### Most basic usage
 ```
 00:53 <s98259> !echo Hello World!
