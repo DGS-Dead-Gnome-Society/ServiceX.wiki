@@ -20,7 +20,7 @@ A pipe is used to delimit choices which can be passed as an argument.
 ## Using the date command (Utilities module)
 **Description:** The date command is used to request the date and time.
 ### Formatting
-The date command supports the interpreted sequences supported by the date command on Unix/Unix-like systems and can be specified to date like so:
+The date command supports the interpreted sequences supported by the date command on Unix/Unix-like systems and can be specified to date with the **-f** or **--format** option like so:
 ```
 00:00 <Helenah> !date -f "%Y-%m-%d %H:%M:%S"
 00:00 <YukiChan> Helenah: 2023-02-05 00:00:26
