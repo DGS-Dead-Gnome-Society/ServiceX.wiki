@@ -31,7 +31,7 @@ You can also specify a time zone string from the tz database with the **-t** or 
 00:03 <Helenah> !date -f "%Y-%m-%d %H:%M:%S %Z" -t "Europe/Amsterdam"
 00:03 <YukiChan> Helenah: 2023-02-05 01:03:35 CET
 ```
-If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything.
+If you do not specify **-t** or **--timezone** option then the system time will be returned instead and **%Z** will not return anything (This may change in the future).
 ## Using the echo (Utilities module)
 **Description:** Not any echo command but a powerful echo command. Echo supports escape characters **\t (Tab)** which will return 4 whitespace characters and **\n (Newline)**. Also supports passing variables to it to return their values such as **$date** and **$time**.
 
