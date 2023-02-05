@@ -4,12 +4,6 @@ Anything surrounded in triangular brackets is required.
 Anything surrounded in square brackets is optional.
 A pipe is used to delimit choices which can be passed as an argument.
 
-## Channels
-* **Join a channel:** ```chanjoin <channel>```
-* **Part a channel:** ```chanpart [channel]```
-* **Cycle a channel:** ```chancycle [channel]```
-* **List joined channels:** ```chanlist [count|fancy]```
-
 ## Utilities
 * **Load a module:** ```module load <module>```
 * **Unload a module:** ```module unload <module>```
@@ -25,10 +19,11 @@ A pipe is used to delimit choices which can be passed as an argument.
 01:34 <YukiChan> s98259: commands  echo  module  time   chancycle  chanlist  dice       why
 01:34 <YukiChan> s98259: date      help  nick    uname  chanjoin   chanpart  digiclock
 ```
-### Joining and parting channels
+### Joining, parting and listing joined channels
 * **Join a channel:** ```chanjoin <channel>```
 * **Part a channel:** ```chanpart [channel]```
 * **Cycle a channel:** ```chancycle [channel]```
+* **List joined channels:** ```chanlist [count|fancy]```
 ## Using the date command (Utilities module)
 **Description:** The date command is used to request the date and time.
 ### Formatting
