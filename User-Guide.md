@@ -17,6 +17,14 @@ A pipe is used to delimit choices which can be passed as an argument.
 * **Enable the automatic loading of a module:** ```module enable <module>```
 * **Disable the automatic loading of a module:** ```module disable <module>```
 
+## Basics
+### How to return a list of commands
+```
+01:34 <s98259> !commands
+01:34 <YukiChan> s98259: There are 15 commands from 3 modules available, these commands are:
+01:34 <YukiChan> s98259: commands  echo  module  time   chancycle  chanlist  dice       why
+01:34 <YukiChan> s98259: date      help  nick    uname  chanjoin   chanpart  digiclock
+```
 ## Using the date command (Utilities module)
 **Description:** The date command is used to request the date and time.
 ### Formatting
